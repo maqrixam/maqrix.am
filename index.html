@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MaqriX — Կահույքի քիմմաքրում Երևանում</title>
+<meta name="claude:search" content="One-page website for MaqriX, an upholstery and mattress dry-cleaning service in Yerevan, written in Armenian. Dark page with neon-green matrix styling, a New Year −20% price list, three how-it-works steps, a photo gallery of real cleaning jobs and contact links to WhatsApp, Instagram, TikTok and Facebook. Landing page, business card site.">
+
+<meta name="description" content="MaqriX — բազմոցների, բազկաթոռների, աթոռների և ներքնակների քիմմաքրում Ձեր տանը, Երևանում։ Ամանորյա զեղչ −20%։ WhatsApp +374 96 123 999">
+<meta name="theme-color" content="#050A06">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MaqriX — Կահույքի քիմմաքրում Երևանում">
+<meta property="og:description" content="Մաքրում ենք Ձեր տանը։ Ամանորյա զեղչ −20%։ WhatsApp +374 96 123 999">
+<meta property="og:image" content="https://maqrix.am/img/og.jpg">
+<meta property="og:url" content="https://maqrix.am/">
+<link rel="preload" href="fonts/armenian.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"MaqriX","description":"Կահույքի քիմմաքրում Ձեր տանը, Երևան","url":"https://maqrix.am/","telephone":"+37496123999","email":"maqrixam@gmail.com","image":"https://maqrix.am/img/og.jpg","areaServed":"Yerevan","address":{"@type":"PostalAddress","addressLocality":"Yerevan","addressCountry":"AM"},"sameAs":["https://www.instagram.com/maqrix.am/","https://www.tiktok.com/@maqrix.am","https://www.facebook.com/profile.php?id=61597197497573"]}
+</script>
+<style>
+@font-face{font-family:"Arm";src:url(fonts/armenian.woff2) format("woff2");font-weight:100 900;font-stretch:62.5% 100%;font-display:swap}
+@font-face{font-family:"Unb";src:url(fonts/unbounded.woff2) format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Man";src:url(fonts/manrope.woff2) format("woff2");font-weight:200 800;font-display:swap}
+:root{--g:#00FF41;--g2:#00C832;--deep:#003B00;--bg:#050A06;--panel:#08130C;--line:rgba(0,255,65,.18);--txt:#E9F5EC;--mut:#9DB8A4;--r:22px;
+--head:"Unb","Arm",system-ui,sans-serif;--body:"Man","Arm",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+.mono{font-family:var(--head);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--g)}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:20;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(5,10,6,.72);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo img{height:34px;width:auto}
+.hr{display:flex;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{all:unset;cursor:pointer;font-family:var(--head);font-size:11px;letter-spacing:.06em;padding:8px 10px;border-radius:999px;color:var(--mut);min-width:24px;text-align:center}
+.lang button:hover{color:var(--txt)}.lang button.on{background:var(--g);color:#021204}
+.lang button:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+nav{display:flex;gap:28px;font-weight:600;font-size:15px;color:var(--mut)}
+nav a:hover{color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:999px;font-weight:700;font-size:16px;padding:15px 26px;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-g{background:var(--g);color:#021204;box-shadow:0 0 0 0 rgba(0,255,65,.5)}
+.btn-g:hover{transform:translateY(-2px);box-shadow:0 10px 34px -6px rgba(0,255,65,.55)}
+.btn-o{border:1.5px solid rgba(0,255,65,.45);color:var(--txt)}
+.btn-o:hover{background:rgba(0,255,65,.08);border-color:var(--g)}
+.btn-sm{padding:10px 18px;font-size:14px}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 70px;overflow:hidden}
+#rain{position:absolute;inset:0;width:100%;height:100%;opacity:.38}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(70% 60% at 30% 45%,rgba(5,10,6,.15),var(--bg) 85%),linear-gradient(180deg,transparent 60%,var(--bg));pointer-events:none}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px}
+.kicker i{width:8px;height:8px;border-radius:50%;background:var(--g);box-shadow:0 0 12px var(--g);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.35}}
+h1{font-family:var(--head);font-weight:800;font-size:clamp(38px,6vw,72px);line-height:1.06;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--g);text-shadow:0 0 28px rgba(0,255,65,.45)}
+.lead{margin:24px 0 34px;font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.hint{margin-top:18px;font-size:14px;color:var(--mut)}
+.hint b{color:var(--txt)}
+.hero-card{position:relative;border-radius:28px;overflow:hidden;border:1px solid var(--line);aspect-ratio:3/4;box-shadow:0 40px 80px -30px rgba(0,0,0,.8)}
+.hero-card img{width:100%;height:100%;object-fit:cover;filter:saturate(.9) contrast(1.05)}
+.hero-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(5,10,6,.9))}
+.badge{position:absolute;z-index:2;left:20px;bottom:20px;right:20px;display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:18px;background:rgba(6,18,10,.82);border:1px solid rgba(0,255,65,.4);backdrop-filter:blur(6px)}
+.badge b{font-family:var(--head);font-size:40px;font-weight:800;color:var(--g);line-height:1;text-shadow:0 0 22px rgba(0,255,65,.5)}
+.badge span{font-size:14px;color:var(--mut);line-height:1.35}
+.badge span strong{display:block;color:var(--txt);font-size:16px}
+.scan{position:absolute;z-index:1;left:0;right:0;height:120px;top:-120px;background:linear-gradient(180deg,transparent,rgba(0,255,65,.18),transparent);animation:scan 4.5s linear infinite}
+@keyframes scan{to{top:100%}}
+/* sections */
+section{padding:110px 0}
+.sh{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:44px;flex-wrap:wrap}
+h2{font-family:var(--head);font-weight:800;font-size:clamp(30px,4vw,48px);line-height:1.1;margin-top:12px}
+.sh p{color:var(--mut);max-width:420px}
+/* prices */
+.prices{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+.panel{position:relative;background:linear-gradient(180deg,rgba(0,255,65,.045),rgba(0,255,65,.01));border:1px solid var(--line);border-radius:var(--r);padding:34px}
+.panel::before,.panel::after{content:"";position:absolute;width:22px;height:22px;border:2px solid var(--g)}
+.panel::before{top:-1px;left:-1px;border-right:0;border-bottom:0;border-top-left-radius:var(--r)}
+.panel::after{bottom:-1px;right:-1px;border-left:0;border-top:0;border-bottom-right-radius:var(--r)}
+.row{display:flex;align-items:baseline;gap:14px;padding:18px 0;border-bottom:1px dashed rgba(0,255,65,.16)}
+.row:last-child{border-bottom:0}
+.row .n{font-weight:700;font-size:19px}
+.row .dots{flex:1;border-bottom:1px dotted rgba(157,184,164,.25);transform:translateY(-6px)}
+.row s{color:#6E8574;font-size:15px}
+.row .p{font-family:var(--head);font-weight:700;font-size:24px;color:var(--g);min-width:120px;text-align:right}
+.row .p small{font-size:15px;font-weight:600}
+.note{margin-top:22px;font-size:14px;color:var(--mut)}
+.promo{display:flex;flex-direction:column;justify-content:space-between;gap:28px;background:radial-gradient(120% 90% at 100% 0%,rgba(0,255,65,.16),transparent 60%),var(--panel)}
+.promo .big{font-family:var(--head);font-weight:800;font-size:clamp(72px,9vw,120px);line-height:.9;color:var(--g);text-shadow:0 0 40px rgba(0,255,65,.4)}
+.promo h3{font-size:22px;margin:10px 0 8px}
+.promo p{color:var(--mut)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.step{padding:30px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line)}
+.step .num{font-family:var(--head);font-size:14px;color:var(--g);letter-spacing:.12em}
+.step h3{font-size:22px;margin:18px 0 10px}
+.step p{color:var(--mut)}
+.step .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(0,255,65,.1);border:1px solid rgba(0,255,65,.3);margin-top:18px}
+.step .ic svg{width:26px;height:26px;stroke:var(--g);fill:none;stroke-width:1.8}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:280px;gap:16px}
+.gal figure{position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:#0b140e}
+.gal figure.w{grid-column:span 2}
+.gal figure.t{grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:12px;bottom:12px;padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700;background:rgba(5,10,6,.78);border:1px solid rgba(0,255,65,.35);backdrop-filter:blur(4px)}
+/* contacts */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.cbig{display:flex;flex-direction:column;justify-content:center;gap:22px}
+.cbig .phone{font-family:var(--head);font-weight:800;white-space:nowrap;font-size:clamp(24px,4vw,46px);color:var(--g);text-shadow:0 0 26px rgba(0,255,65,.35)}
+.links{display:grid;gap:12px}
+.lk{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:16px;background:var(--panel);border:1px solid var(--line);transition:border-color .2s,transform .15s}
+.lk:hover{border-color:var(--g);transform:translateX(4px)}
+.lk .ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(0,255,65,.1);flex:none}
+.lk .ico svg{width:22px;height:22px;fill:var(--g)}
+.lk small{display:block;color:var(--mut);font-size:13px}
+.lk b{font-size:17px}
+.lk .arr{margin-left:auto;color:var(--g);font-family:var(--head)}
+footer{border-top:1px solid var(--line);padding:34px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{height:26px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--g);display:none;place-items:center;box-shadow:0 10px 30px -6px rgba(0,255,65,.6)}
+.fab svg{width:30px;height:30px;fill:#021204}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+@media (max-width:900px){
+ nav{display:none}
+ .hero .wrap,.prices,.contact{grid-template-columns:1fr}
+ .hero-card{max-width:420px;aspect-ratio:4/4.4}
+ .steps{grid-template-columns:1fr}
+ .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:220px}
+ .gal figure.w{grid-column:span 2}
+ section{padding:80px 0}
+ .fab{display:grid}
+ .badge b{font-size:32px}.badge{gap:12px;padding:14px}
+ .gal figure.t{grid-row:span 1}
+ .panel{padding:24px}
+ .row .n{font-size:17px}.row .p{font-size:20px;min-width:96px}
+}
+@media (max-width:520px){header .btn-sm span{display:none}.row s{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+ <symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></symbol>
+ <symbol id="ph" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></symbol>
+ <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM12 2c-2.7 0-3 0-4.1.1A7.3 7.3 0 0 0 5.5 2.5a5 5 0 0 0-3 3 7.3 7.3 0 0 0-.4 2.4C2 9 2 9.3 2 12s0 3 .1 4.1a7.3 7.3 0 0 0 .4 2.4 5 5 0 0 0 3 3 7.3 7.3 0 0 0 2.4.4c1.1.1 1.4.1 4.1.1s3 0 4.1-.1a7.3 7.3 0 0 0 2.4-.4 5 5 0 0 0 3-3 7.3 7.3 0 0 0 .4-2.4c.1-1.1.1-1.4.1-4.1s0-3-.1-4.1a7.3 7.3 0 0 0-.4-2.4 5 5 0 0 0-3-3 7.3 7.3 0 0 0-2.4-.4C15 2 14.7 2 12 2Zm0 1.8c2.7 0 3 0 4 .1a5.5 5.5 0 0 1 1.9.3 3.2 3.2 0 0 1 1.9 1.9 5.5 5.5 0 0 1 .3 1.9c.1 1 .1 1.3.1 4s0 3-.1 4a5.5 5.5 0 0 1-.3 1.9 3.2 3.2 0 0 1-1.9 1.9 5.5 5.5 0 0 1-1.9.3c-1 .1-1.3.1-4 .1s-3 0-4-.1a5.5 5.5 0 0 1-1.9-.3 3.2 3.2 0 0 1-1.9-1.9 5.5 5.5 0 0 1-.3-1.9c-.1-1-.1-1.3-.1-4s0-3 .1-4a5.5 5.5 0 0 1 .3-1.9 3.2 3.2 0 0 1 1.9-1.9A5.5 5.5 0 0 1 8 3.9c1-.1 1.3-.1 4-.1Z"/></symbol>
+ <symbol id="fb" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></symbol>
+ <symbol id="tt" viewBox="0 0 24 24"><path d="M16.6 2h-3.3v13.3a2.9 2.9 0 1 1-2-2.7V9.2a6.2 6.2 0 1 0 5.3 6.1V8.6a7.8 7.8 0 0 0 4.4 1.4V6.7a4.5 4.5 0 0 1-4.4-4.7Z"/></symbol>
+ <symbol id="ml" viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1Zm1 2.4V17h16V7.4l-8 5.3-8-5.3ZM5.2 7 12 11.5 18.8 7H5.2Z"/></symbol>
+</svg>
+
+<header>
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="MaqriX"><img src="img/logo.svg" alt="MaqriX" width="123" height="34"></a>
+  <nav><a href="#prices" data-t="n1">Գներ</a><a href="#how" data-t="n2">Ինչպես ենք աշխատում</a><a href="#works" data-t="n3">Աշխատանքներ</a><a href="#contact" data-t="n4">Կապ</a></nav>
+  <div class="hr"><div class="lang" role="group" aria-label="Language"><button data-l="hy">ՀԱՅ</button><button data-l="en">EN</button><button data-l="ru">РУ</button></div><a class="btn btn-g btn-sm" href="https://wa.me/37496123999" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span>WhatsApp</span></a></div>
+ </div>
+</header>
+
+<main id="top">
+ <section class="hero">
+  <canvas id="rain" aria-hidden="true"></canvas>
+  <div class="wrap">
+   <div>
+    <div class="kicker mono"><i></i><span data-t="k1">Երևան · Գալիս ենք Ձեզ մոտ</span></div>
+    <h1 data-t="h1">Կահույքի <em>քիմմաքրում</em> Ձեր տանը</h1>
+    <p class="lead" data-t="lead">Բազմոցներ, բազկաթոռներ, աթոռներ և ներքնակներ։ Մաքրում ենք տեղում՝ պրոֆեսիոնալ սարքավորումներով և կահույքի համար անվտանգ միջոցներով։</p>
+    <div class="cta">
+     <a class="btn btn-g" href="https://wa.me/37496123999" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-t="c1">Գրել WhatsApp-ով</span></a>
+     <a class="btn btn-o" href="tel:+37496123999"><svg style="fill:var(--g)"><use href="#ph"/></svg>+374 96 123 999</a>
+    </div>
+    <p class="hint" data-t="hint">Ուղարկեք կահույքի նկարը՝ <b>գնառաջարկի համար</b></p>
+   </div>
+   <div class="hero-card rv">
+    <div class="scan"></div>
+    <img src="img/stripe.webp" alt="Բազմոցի քիմմաքրում MaqriX" width="608" height="810" fetchpriority="high">
+    <div class="badge"><b>−20%</b><span data-t="badge"><strong>Ամանորյա զեղչ</strong>բոլոր ծառայությունների համար</span></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="prices">
+  <div class="wrap">
+   <div class="sh rv"><div><div class="mono" data-t="m1">// Գներ</div><h2 data-t="h2a">Ամանորյա գներ</h2></div><p data-t="pa">Վերջնական գինը կասենք նկարով՝ կախված չափից և աղտոտվածությունից։</p></div>
+   <div class="prices">
+    <div class="panel rv">
+     <div class="row"><span class="n" data-t="r1">Բազմոց</span><span class="dots"></span><s>10 000</s><span class="p">8 000 <small>֏</small></span></div>
+     <div class="row"><span class="n" data-t="r2">Անկյունային բազմոց</span><span class="dots"></span><s>15 000</s><span class="p">12 000 <small>֏</small></span></div>
+     <div class="row"><span class="n" data-t="r3">Բազկաթոռ</span><span class="dots"></span><s>3 000</s><span class="p">2 400 <small>֏</small></span></div>
+     <div class="row"><span class="n" data-t="r4">Աթոռ</span><span class="dots"></span><s>1 000</s><span class="p">800 <small>֏</small></span></div>
+     <div class="row"><span class="n" data-t="r5">Ներքնակ</span><span class="dots"></span><s>10 000</s><span class="p">8 000 <small>֏</small></span></div>
+    </div>
+    <div class="panel promo rv">
+     <div><div class="mono" data-t="m2">// Ամանոր</div><div class="big">−20%</div><h3 data-t="h3p">Մաքուր կահույք՝ տոներից առաջ</h3><p data-t="pp">Հյուրերը կգան, իսկ բազմոցը կլինի թարմ ու մաքուր։</p></div>
+     <a class="btn btn-g" href="https://wa.me/37496123999" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-t="c2">Իմանալ գինը</span></a>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="how">
+  <div class="wrap">
+   <div class="sh rv"><div><div class="mono" data-t="m3">// Պարզ է</div><h2 data-t="n2">Ինչպես ենք աշխատում</h2></div></div>
+   <div class="steps">
+    <div class="step rv"><div class="num">01</div><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8 6l1.5-2h5L16 6"/></svg></div><h3 data-t="s1">Ուղարկեք նկարը</h3><p data-t="s1p">Լուսանկարեք կահույքը և ուղարկեք WhatsApp-ով կամ Instagram-ով։</p></div>
+    <div class="step rv"><div class="num">02</div><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 12h16M4 6h16M4 18h10"/></svg></div><h3 data-t="s2">Ստացեք գինը</h3><p data-t="s2p">Կասենք ճշգրիտ գինը և կպայմանավորվենք Ձեզ հարմար օր ու ժամ։</p></div>
+    <div class="step rv"><div class="num">03</div><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div><h3 data-t="s3">Մենք գալիս ենք</h3><p data-t="s3p">Գալիս ենք Ձեր տուն ամբողջ սարքավորումներով և մաքրում տեղում։</p></div>
+   </div>
+  </div>
+ </section>
+
+ <section id="works">
+  <div class="wrap">
+   <div class="sh rv"><div><div class="mono" data-t="m4">// Արդյունք</div><h2 data-t="h2w">Մեր աշխատանքները</h2></div><p data-t="pw">Իրական լուսանկարներ մեր պատվերներից։</p></div>
+   <div class="gal">
+    <figure class="w rv"><img src="img/before_after.webp" alt="Աթոռներ՝ առաջ և հետո" loading="lazy"><figcaption data-t="g1">Աթոռներ՝ առաջ և հետո</figcaption></figure>
+    <figure class="t rv"><img src="img/deep.webp" alt="Խորը մաքրում" loading="lazy"><figcaption data-t="g2">Խորը մաքրում</figcaption></figure>
+    <figure class="t rv"><img src="img/sofa.webp" alt="Մաքրված անկյունային բազմոց" loading="lazy"><figcaption data-t="r2">Անկյունային բազմոց</figcaption></figure>
+    <figure class="rv"><img src="img/chair_work.webp" alt="Աթոռի մաքրում" loading="lazy"><figcaption data-t="g4">Աթոռի մաքրում</figcaption></figure>
+    <figure class="rv"><img src="img/chairs.webp" alt="Մաքրված աթոռներ" loading="lazy"><figcaption data-t="g5">Աթոռներ</figcaption></figure>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact">
+  <div class="wrap">
+   <div class="contact">
+    <div class="panel cbig rv">
+     <div class="mono" data-t="m5">// Կապ</div>
+     <h2 style="margin:0" data-t="h2c">Գրեք կամ զանգահարեք</h2>
+     <a class="phone" href="tel:+37496123999">+374 96 123 999</a>
+     <p style="color:var(--mut)" data-t="pc">Ուղարկեք կահույքի նկարը WhatsApp-ով, և մենք կասենք գինը։ Աշխատում ենք ամբողջ Երևանում։</p>
+     <div class="cta"><a class="btn btn-g" href="https://wa.me/37496123999" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a><a class="btn btn-o" href="tel:+37496123999"><svg style="fill:var(--g)"><use href="#ph"/></svg><span data-t="call">Զանգել</span></a></div>
+    </div>
+    <div class="links rv">
+     <a class="lk" href="https://www.instagram.com/maqrix.am/" target="_blank" rel="noopener"><span class="ico"><svg><use href="#ig"/></svg></span><span><small>Instagram</small><b>@maqrix.am</b></span><span class="arr">→</span></a>
+     <a class="lk" href="https://www.tiktok.com/@maqrix.am" target="_blank" rel="noopener"><span class="ico"><svg><use href="#tt"/></svg></span><span><small>TikTok</small><b>@maqrix.am</b></span><span class="arr">→</span></a>
+     <a class="lk" href="https://www.facebook.com/profile.php?id=61597197497573" target="_blank" rel="noopener"><span class="ico"><svg><use href="#fb"/></svg></span><span><small>Facebook</small><b>MaqriX</b></span><span class="arr">→</span></a>
+     <a class="lk" href="https://wa.me/37496123999" target="_blank" rel="noopener"><span class="ico"><svg><use href="#wa"/></svg></span><span><small>WhatsApp</small><b>+374 96 123 999</b></span><span class="arr">→</span></a>
+     <a class="lk" href="mailto:maqrixam@gmail.com"><span class="ico"><svg><use href="#ml"/></svg></span><span><small data-t="mail">Էլ. փոստ</small><b>maqrixam@gmail.com</b></span><span class="arr">→</span></a>
+    </div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap"><img src="img/logo.svg" alt="MaqriX"><span data-t="foot">© 2026 MaqriX · Կահույքի քիմմաքրում · Երևան</span></div></footer>
+<a class="fab" href="https://wa.me/37496123999" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+(()=>{const c=document.getElementById('rain'),x=c.getContext('2d');const ch='MAQRIX01アイウエオカキクケコ<>/{}=+*'.split('');let w,h,cols,drops,fs=16,run=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+function rs(){const r=c.getBoundingClientRect();w=c.width=r.width;h=c.height=r.height;cols=Math.ceil(w/fs);drops=Array.from({length:cols},()=>Math.random()*-h/fs)}
+rs();addEventListener('resize',rs);x.font=fs+'px monospace';
+let last=0;function f(t){requestAnimationFrame(f);if(t-last<55)return;last=t;x.fillStyle='rgba(5,10,6,.14)';x.fillRect(0,0,w,h);x.font=fs+'px monospace';
+for(let i=0;i<cols;i++){const y=drops[i]*fs;x.fillStyle=Math.random()<.04?'#C8FFD4':'#00FF41';x.fillText(ch[Math.random()*ch.length|0],i*fs,y);if(y>h&&Math.random()>.975)drops[i]=0;drops[i]+=1}}
+if(run)requestAnimationFrame(f);
+const io=new IntersectionObserver(e=>e.forEach(n=>{if(n.isIntersecting){n.target.classList.add('on');io.unobserve(n.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));})();
+</script>
+<script>
+{const T={
+en:{_t:"MaqriX — Upholstery cleaning in Yerevan",n1:"Prices",n2:"How it works",n3:"Our work",n4:"Contact",k1:"Yerevan · We come to you",h1:"Upholstery <em>dry cleaning</em> at your home",lead:"Sofas, armchairs, chairs and mattresses. We clean on site with professional equipment and furniture-safe products.",c1:"Message on WhatsApp",hint:"Send a photo of your furniture <b>for a quote</b>",badge:"<strong>New Year discount</strong>on all services",m1:"// Prices",h2a:"New Year prices",pa:"We confirm the final price from a photo — it depends on size and soiling.",r1:"Sofa",r2:"Corner sofa",r3:"Armchair",r4:"Chair",r5:"Mattress",m2:"// New Year",h3p:"Clean furniture before the holidays",pp:"Guests are coming — and your sofa will be fresh and clean.",c2:"Get a price",m3:"// Simple",s1:"Send a photo",s1p:"Take a photo of your furniture and send it via WhatsApp or Instagram.",s2:"Get the price",s2p:"We tell you the exact price and agree on a day and time that suit you.",s3:"We come to you",s3p:"We come to your home with all the equipment and clean on site.",m4:"// Results",h2w:"Our work",pw:"Real photos from our jobs.",g1:"Chairs: before and after",g2:"Deep cleaning",g4:"Chair cleaning",g5:"Chairs",m5:"// Contact",h2c:"Message or call us",pc:"Send a photo of your furniture on WhatsApp and we will tell you the price. We work all over Yerevan.",call:"Call",mail:"Email",foot:"© 2026 MaqriX · Upholstery cleaning · Yerevan"},
+ru:{_t:"MaqriX — Химчистка мебели в Ереване",n1:"Цены",n2:"Как мы работаем",n3:"Наши работы",n4:"Контакты",k1:"Ереван · Выезжаем к вам",h1:"<em>Химчистка</em> мебели у вас дома",lead:"Диваны, кресла, стулья и матрасы. Чистим на месте профессиональным оборудованием и безопасными для мебели средствами.",c1:"Написать в WhatsApp",hint:"Пришлите фото мебели — <b>назовём цену</b>",badge:"<strong>Новогодняя скидка</strong>на все услуги",m1:"// Цены",h2a:"Новогодние цены",pa:"Точную цену назовём по фото — она зависит от размера и загрязнения.",r1:"Диван",r2:"Угловой диван",r3:"Кресло",r4:"Стул",r5:"Матрас",m2:"// Новый год",h3p:"Чистая мебель к праздникам",pp:"Гости придут, а диван будет свежим и чистым.",c2:"Узнать цену",m3:"// Просто",s1:"Пришлите фото",s1p:"Сфотографируйте мебель и отправьте в WhatsApp или Instagram.",s2:"Узнайте цену",s2p:"Назовём точную цену и договоримся об удобном дне и времени.",s3:"Мы приезжаем",s3p:"Приезжаем к вам со всем оборудованием и чистим на месте.",m4:"// Результат",h2w:"Наши работы",pw:"Реальные фото с наших заказов.",g1:"Стулья: до и после",g2:"Глубокая чистка",g4:"Чистка стула",g5:"Стулья",m5:"// Контакты",h2c:"Пишите или звоните",pc:"Пришлите фото мебели в WhatsApp — и мы назовём цену. Работаем по всему Еревану.",call:"Позвонить",mail:"Почта",foot:"© 2026 MaqriX · Химчистка мебели · Ереван"}};
+const els=[...document.querySelectorAll('[data-t]')],hy={_t:document.title};
+els.forEach(e=>{hy[e.dataset.t]??=e.innerHTML});T.hy=hy;
+const btns=document.querySelectorAll('.lang button');
+function set(l){const d=T[l]||hy;els.forEach(e=>{const v=d[e.dataset.t];if(v!=null)e.innerHTML=v});document.title=d._t;document.documentElement.lang=l;btns.forEach(b=>b.classList.toggle('on',b.dataset.l===l));try{localStorage.setItem('mx_lang',l)}catch(_){}}
+btns.forEach(b=>b.addEventListener('click',()=>set(b.dataset.l)));
+let l='hy';try{l=localStorage.getItem('mx_lang')||''}catch(_){}
+if(!T[l]){const n=(navigator.language||'').slice(0,2);l=n==='ru'?'ru':n==='hy'?'hy':n==='en'?'en':'hy'}
+set(l)}
+</script>
+</body>
+</html>
